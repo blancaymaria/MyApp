@@ -1,0 +1,65 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      FORMULARIO
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+   <div class="overlay"></div>
+    <div class="container">
+        <h1>Comunicar Incidencia</h1>
+        <form id="incidencia-form" action="#" method="post">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" required>
+
+            <label for="direccion">Dirección:</label>
+            <input type="text" id="direccion" name="direccion" required>
+
+            <label for="tipo_incidencia">Tipo de incidencia:</label>
+            <select id="tipo_incidencia" name="tipo_incidencia" required>
+                <option value="">Seleccione una opción</option>
+                <option value="fallo_produccion">Fallo en la producción</option>
+                <option value="panel_danado">Panel dañado</option>
+                <option value="inversor">Problema con el inversor</option>
+                <option value="otros">Otros</option>
+            </select>
+
+            <label for="descripcion">Descripción de la incidencia:</label>
+            <textarea id="descripcion" name="descripcion" rows="5" required></textarea>
+
+            <label for="hora_contacto">Horario preferido para ser contactado:</label>
+            <select id="hora_contacto" name="hora_contacto" required>
+                <option value="">Seleccione una opción</option>
+                <option value="mañana">Mañana (9:00 AM - 12:00 PM)</option>
+                <option value="tarde">Tarde (1:00 PM - 4:00 PM)</option>
+                <option value="tarde_tarde">Tarde tarde (4:00 PM - 6:00 PM)</option>
+                <option value="otro">Otro (especificar en comentarios)</option>
+            </select>
+
+            <label for="comentarios_horario">Comentarios adicionales sobre el horario:</label>
+            <textarea id="comentarios_horario" name="comentarios_horario" rows="2"></textarea>
+
+            <button type="submit">Enviar incidencia</button>
+        </form>
+        <div id="incidencia-numero"></div>
+    </div>
+
+    <script src="incidencias.js"></script>
+
+<h4>&#64;Aplicacion de Ruth Nicolas Villoria</h4>
+
+</ion-content>
+
+
+
+
+
+

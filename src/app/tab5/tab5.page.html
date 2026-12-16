@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Usos del Sol
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="map-container">
+    <div id="mapId5"></div>
+
+    <div class="map-legend">
+      <div class="legend-title">Usos del suelo</div>
+      <div class="legend-item" *ngFor="let item of legendData">
+        <div class="legend-color" [style.background]="item.color"></div>
+        <div class="legend-label">{{ item.label }}</div>
+      </div>
+    </div>
+  </div>
+</ion-content>

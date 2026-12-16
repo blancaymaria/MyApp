@@ -1,0 +1,35 @@
+{
+"properties": [
+{
+"place": "Ajuntament de Corbera de llobregat",
+"long": 1.931387,
+"lat": 41.416943 
+},
+{
+"place": "Iglesia de Santa Maria",
+"long": 1.9314,
+"lat": 41.4169
+},
+{
+"place": "Castillo de Corbera",
+"long": 1.9340,
+"lat": 41.4147
+},
+{
+"place": "Monestir de Sant Ponce",
+"long": 1.9480,
+"lat": 41.4150
+},
+{
+"place": "Plaça Major de Corbera",
+"long": 1.9310,
+"lat": 41.4165
+},
+{
+"place": "Gorg de la Mola",
+"long": 1.978385,
+"lat": 41.443157
+}
+]
+}
+
